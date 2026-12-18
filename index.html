@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f5f8f6" />
+    <meta
+      name="description"
+      content="LikaCare, dashboard demo untuk mengelola kunjungan pasien."
+    />
+    <title>LikaCare — Ruang layanan yang lebih baik</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Navigasi utama">
+        <a class="brand" href="#home" data-view-link="home" aria-label="LikaCare beranda">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 40 40" fill="none">
+              <rect width="40" height="40" rx="14" fill="currentColor" />
+              <path d="M20 10v20M10 20h20" stroke="white" stroke-width="3.5" stroke-linecap="round" />
+            </svg>
+          </span>
+          <span class="brand-name">lika<span>care</span><small>CARE, WITH YOU</small></span>
+        </a>
+
+        <p class="nav-caption">MENU UTAMA</p>
+        <nav class="main-nav">
+          <a class="nav-link active" href="#home" data-view-link="home" aria-current="page">
+            <span class="nav-icon" aria-hidden="true">⌂</span> Beranda
+          </a>
+          <a class="nav-link" href="#dashboard" data-view-link="dashboard">
+            <span class="nav-icon" aria-hidden="true">▦</span> Dashboard
+          </a>
+          <a class="nav-link" href="#pasien" data-view-link="patients">
+            <span class="nav-icon" aria-hidden="true">♡</span> Data pasien
+          </a>
+        </nav>
+
+        <div class="sidebar-bottom">
+          <div class="help-card">
+            <span class="help-spark" aria-hidden="true">✦</span>
+            <strong>Butuh bantuan?</strong>
+            <p>Tim kami siap membantu Anda.</p>
+            <a href="mailto:bantuan@likacare.id">Hubungi kami <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="sidebar-profile">
+            <div class="avatar avatar-small">LD</div>
+            <div><strong>Likalisdiawati</strong><span>Administrator</span></div>
+            <span class="profile-more" aria-hidden="true">···</span>
+          </div>
+        </div>
+      </aside>
+
+      <main class="main-content">
+        <header class="topbar">
+          <div class="breadcrumb"><span>Likacare</span><span class="crumb-slash">/</span><strong id="page-title">Beranda</strong></div>
+          <div class="topbar-right">
+            <span class="today-label" id="today-label"></span>
+            <button class="icon-button notification-button" type="button" aria-label="Notifikasi">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4" /></svg>
+              <i></i>
+            </button>
+            <div class="avatar">LD</div>
+          </div>
+        </header>
+
+        <section class="view active" id="home-view" data-view="home">
+          <div class="welcome-hero">
+            <div class="hero-copy">
+              <span class="eyebrow"><span class="eyebrow-dot"></span> RUANG LAYANAN ANDA</span>
+              <h1>Merawat dengan hati,<br /><em>dimulai dari sini.</em></h1>
+              <p>Selamat datang di ruang kerja LikaCare. Kelola layanan dan data kunjungan pasien dengan lebih mudah hari ini.</p>
+              <div class="hero-actions">
+                <button class="button button-primary" type="button" data-go="dashboard">Buka dashboard <span aria-hidden="true">↗</span></button>
+                <button class="button button-secondary" type="button" data-go="patients">+ Tambah pasien</button>
+              </div>
+              <div class="hero-note"><span class="note-check" aria-hidden="true">✓</span> Data demo hanya tersimpan selama halaman terbuka</div>
+            </div>
+            <div class="hero-art" aria-hidden="true">
+              <div class="art-orbit orbit-one"></div>
+              <div class="art-orbit orbit-two"></div>
+              <div class="art-sun"></div>
+              <div class="art-leaf leaf-one"></div>
+              <div class="art-leaf leaf-two"></div>
+              <div class="art-card">
+                <div class="art-card-top"><span class="art-card-icon">✳</span><span>CARE MOMENT</span><span class="art-card-dots">···</span></div>
+                <div class="art-card-line"></div>
+                <div class="art-card-line short"></div>
+                <div class="art-card-bottom"><span class="art-mini-avatar">✿</span><span>Setiap pasien berarti.</span></div>
+              </div>
+              <div class="floating-pill"><span>✦</span> Layanan penuh perhatian</div>
+            </div>
+          </div>
+
+          <div class="section-heading home-heading">
+            <div><span class="eyebrow">MULAI DARI SINI</span><h2>Semua yang Anda butuhkan</h2></div>
+            <span class="soft-label">Sederhana. Terorganisir. Peduli.</span>
+          </div>
+          <div class="shortcut-grid">
+            <button class="shortcut-card" type="button" data-go="dashboard">
+              <span class="shortcut-icon mint">▦</span><span class="shortcut-arrow" aria-hidden="true">↗</span>
+              <strong>Lihat dashboard</strong><span>Ringkasan kunjungan dan aktivitas hari ini</span>
+            </button>
+            <button class="shortcut-card" type="button" data-go="patients">
+              <span class="shortcut-icon peach">＋</span><span class="shortcut-arrow" aria-hidden="true">↗</span>
+              <strong>Daftarkan pasien</strong><span>Catat informasi kunjungan pasien baru</span>
+            </button>
+            <div class="quote-card">
+              <span class="quote-mark" aria-hidden="true">“</span>
+              <p>Perhatian kecil dapat membuat perbedaan besar dalam perjalanan kesehatan seseorang.</p>
+              <span class="quote-credit">— Catatan hari ini</span>
+            </div>
+          </div>
+          <p class="privacy-note"><span aria-hidden="true">ⓘ</span> Ini adalah prototipe antarmuka. Jangan masukkan data pasien nyata; data tidak dikirim ke server.</p>
+        </section>
+
+        <section class="view" id="dashboard-view" data-view="dashboard" hidden>
+          <div class="page-intro">
+            <div><span class="eyebrow">RINGKASAN HARI INI</span><h1>Dashboard</h1><p>Pantau aktivitas layanan Anda dalam satu tampilan.</p></div>
+            <button class="button button-primary" type="button" data-go="patients"><span aria-hidden="true">＋</span> Pasien baru</button>
+          </div>
+          <div class="metrics-grid">
+            <article class="metric-card"><div class="metric-top"><span>Total kunjungan</span><span class="metric-icon mint">▦</span></div><strong id="visit-count">0</strong><span class="metric-caption">Tercatat di sesi ini</span><div class="metric-foot"><span class="metric-trend">↗</span> Data sesi berjalan</div></article>
+            <article class="metric-card"><div class="metric-top"><span>Pasien terdaftar</span><span class="metric-icon lilac">♡</span></div><strong id="patient-count">0</strong><span class="metric-caption">Pasien unik</span><div class="metric-foot"><span class="metric-trend">✳</span> Data sesi berjalan</div></article>
+            <article class="metric-card"><div class="metric-top"><span>Kunjungan hari ini</span><span class="metric-icon peach">☼</span></div><strong id="today-count">0</strong><span class="metric-caption">Berdasarkan tanggal kunjungan</span><div class="metric-foot"><span class="metric-trend">✓</span> Diperbarui otomatis</div></article>
+          </div>
+          <section class="panel visits-panel">
+            <div class="panel-heading"><div><span class="eyebrow">AKTIVITAS</span><h2>Kunjungan terbaru</h2></div><button class="text-button" type="button" data-go="patients">Lihat formulir <span aria-hidden="true">→</span></button></div>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>Nama pasien</th><th>Tanggal kunjungan</th><th>Jenis layanan</th><th>Dokter</th><th>Status</th></tr></thead>
+                <tbody id="recent-patients"></tbody>
+              </table>
+              <div class="empty-state" id="dashboard-empty"><span class="empty-illustration" aria-hidden="true">✳</span><strong>Belum ada kunjungan</strong><p>Data yang Anda tambahkan akan muncul di sini selama sesi ini.</p><button class="button button-secondary" type="button" data-go="patients">Tambah kunjungan</button></div>
+            </div>
+          </section>
+          <p class="privacy-note"><span aria-hidden="true">ⓘ</span> Data hanya tersimpan sementara di memori halaman dan akan hilang saat halaman dimuat ulang.</p>
+        </section>
+
+        <section class="view" id="patients-view" data-view="patients" hidden>
+          <div class="page-intro">
+            <div><span class="eyebrow">PENDAFTARAN KUNJUNGAN</span><h1>Formulir data pasien</h1><p>Catat informasi dasar untuk kunjungan layanan.</p></div>
+            <span class="secure-badge"><span aria-hidden="true">✦</span> Prototipe lokal</span>
+          </div>
+          <div class="form-layout">
+            <form class="panel patient-form" id="patient-form">
+              <div class="form-heading"><span class="form-heading-icon">＋</span><div><h2>Informasi pasien</h2><p>Kolom bertanda <span class="required">*</span> wajib diisi.</p></div></div>
+              <div class="form-grid">
+                <label class="field field-wide">Nama lengkap <span class="required">*</span><input name="name" type="text" placeholder="Contoh: Nadia Putri" autocomplete="name" maxlength="100" required /></label>
+                <label class="field">Tanggal lahir <span class="required">*</span><input name="birthDate" type="date" required /></label>
+                <label class="field">Jenis kelamin <span class="required">*</span><select name="gender" required><option value="" disabled selected>Pilih jenis kelamin</option><option value="Perempuan">Perempuan</option><option value="Laki-laki">Laki-laki</option><option value="Tidak disebutkan">Tidak disebutkan</option></select></label>
+                <label class="field">Nomor telepon <span class="optional">(opsional)</span><input name="phone" type="tel" placeholder="08xx xxxx xxxx" autocomplete="tel" maxlength="20" /></label>
+                <label class="field">Tanggal kunjungan <span class="required">*</span><input name="visitDate" id="visit-date" type="date" required /></label>
+                <label class="field">Jenis layanan <span class="required">*</span><select name="service" required><option value="" disabled selected>Pilih layanan</option><option>Konsultasi umum</option><option>Pemeriksaan rutin</option><option>Konsultasi lanjutan</option><option>Layanan kesehatan lainnya</option></select></label>
+                <label class="field">Dokter / tenaga kesehatan <span class="required">*</span><input name="provider" type="text" placeholder="Nama dokter atau tenaga kesehatan" maxlength="100" required /></label>
+                <label class="field field-wide">Catatan kunjungan <span class="optional">(opsional)</span><textarea name="notes" rows="4" placeholder="Catatan singkat terkait kunjungan..." maxlength="500"></textarea><span class="field-hint">Hindari mencantumkan informasi medis sensitif di prototipe ini.</span></label>
+              </div>
+              <div class="form-footer"><p><span class="required">*</span> Informasi wajib diisi</p><div><button class="button button-secondary" type="reset">Bersihkan</button><button class="button button-primary" type="submit">Simpan data <span aria-hidden="true">→</span></button></div></div>
+              <div class="form-message" id="form-message" role="status" aria-live="polite"></div>
+            </form>
+            <aside class="form-aside">
+              <div class="aside-card"><span class="aside-icon">✦</span><h3>Privasi pasien adalah prioritas.</h3><p>Formulir ini hanya contoh tampilan. Data yang dimasukkan tidak disimpan secara permanen atau dikirim ke mana pun.</p><div class="aside-divider"></div><span class="aside-caption">TIPS PENDAFTARAN</span><p class="aside-tip">Pastikan nama dan tanggal kunjungan sudah benar sebelum menyimpan.</p></div>
+              <div class="aside-number"><span>♡</span><div><strong>Pelayanan penuh empati</strong><p>Setiap langkah dimulai dengan kepedulian.</p></div></div>
+            </aside>
+          </div>
+          <p class="privacy-note"><span aria-hidden="true">ⓘ</span> Jangan gunakan data pasien nyata. Prototipe ini tidak memiliki backend, autentikasi, atau penyimpanan aman.</p>
+        </section>
+
+        <footer class="app-footer"><span>© <span id="current-year"></span> LikaCare by Likalisdiawati</span><span>Dibuat dengan <span class="footer-heart">♥</span> untuk layanan yang lebih baik</span></footer>
+      </main>
+    </div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
